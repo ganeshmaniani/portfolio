@@ -1,38 +1,160 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
-
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
-
-    For more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
-
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
-  -->
   <base href="$FLUTTER_BASE_HREF">
 
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="A new Flutter project.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary Meta Tags -->
+  <title>Sudalai Ganesh M | Flutter Developer Portfolio</title>
+  <meta name="title" content="Sudalai Ganesh M | Flutter Developer Portfolio">
+  <meta name="description" content="Portfolio of Sudalai Ganesh M — Flutter Developer with 3+ years of experience building scalable Android, iOS, and desktop apps using Flutter, Dart, Riverpod, Provider, and Clean Architecture.">
+  <meta name="keywords" content="Sudalai Ganesh M, Flutter Developer, Dart, Riverpod, Provider, Clean Architecture, Cross-Platform Mobile Developer, Thoothukudi, Tamil Nadu, Portfolio">
+  <meta name="author" content="Sudalai Ganesh M">
+  <meta name="theme-color" content="#121212">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sudalai Ganesh M | Flutter Developer">
+  <meta property="og:description" content="Flutter Developer with 3+ years of experience delivering high-performance apps across fintech, logistics, healthcare, and e-commerce.">
+  <meta property="og:image" content="icons/Icon-512.png">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Sudalai Ganesh M | Flutter Developer">
+  <meta property="twitter:description" content="Cross-platform mobile and desktop apps built with Flutter, Dart, Riverpod, and Clean Architecture.">
+  <meta property="twitter:image" content="icons/Icon-512.png">
 
   <!-- iOS meta tags & icons -->
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="my_portfolio">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Sudalai Ganesh M">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
 
   <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png"/>
+  <link rel="icon" type="image/png" href="favicon.png">
 
-  <title>my_portfolio</title>
   <link rel="manifest" href="manifest.json">
+
+  <style>
+    :root {
+      color-scheme: dark light;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background-color: #121212;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      overflow-x: hidden;
+    }
+
+    @media (any-hover: hover) and (any-pointer: fine) {
+      html, body, body *, flutter-view, flt-glass-pane {
+        cursor: none !important;
+      }
+    }
+
+    #splash-loader {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at top right, rgba(253, 111, 0, 0.14), transparent 45%),
+                  radial-gradient(circle at bottom left, rgba(228, 100, 0, 0.12), transparent 45%),
+                  #121212;
+      color: #FEFEFE;
+      transition: opacity 0.4s ease, visibility 0.4s ease;
+    }
+
+    #splash-loader.hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .splash-badge {
+      width: 72px;
+      height: 72px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #FD6F00, #E60026);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: #FFFFFF;
+      box-shadow: 0 18px 40px rgba(253, 111, 0, 0.28);
+      animation: pulseGlow 1.8s ease-in-out infinite;
+    }
+
+    .splash-name {
+      margin-top: 20px;
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+      color: #FEFEFE;
+    }
+
+    .splash-subtitle {
+      margin-top: 6px;
+      font-size: 13px;
+      color: #959595;
+    }
+
+    .splash-bar {
+      margin-top: 24px;
+      width: 160px;
+      height: 3px;
+      border-radius: 999px;
+      background: rgba(149, 149, 149, 0.2);
+      overflow: hidden;
+    }
+
+    .splash-bar-fill {
+      width: 45%;
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #FD6F00, #E60026);
+      animation: slideLoad 1.2s ease-in-out infinite;
+    }
+
+    @keyframes pulseGlow {
+      0%, 100% { transform: scale(1); box-shadow: 0 18px 40px rgba(253, 111, 0, 0.28); }
+      50% { transform: scale(1.04); box-shadow: 0 22px 48px rgba(230, 0, 38, 0.32); }
+    }
+
+    @keyframes slideLoad {
+      0% { transform: translateX(-100%); }
+      100% { transform: translateX(250%); }
+    }
+  </style>
 </head>
 <body>
+  <div id="splash-loader" aria-label="Loading portfolio">
+    <div class="splash-badge">SG</div>
+    <div class="splash-name">Sudalai Ganesh M</div>
+    <div class="splash-subtitle">Flutter Developer</div>
+    <div class="splash-bar"><div class="splash-bar-fill"></div></div>
+  </div>
+
+  <script>
+    window.addEventListener('flutter-first-frame', function () {
+      const loader = document.getElementById('splash-loader');
+      if (loader) {
+        loader.classList.add('hidden');
+        setTimeout(() => loader.remove(), 450);
+      }
+    });
+  </script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>
